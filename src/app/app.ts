@@ -1,12 +1,21 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Layer1 } from './layer-1/layer-1';
+import { Layer1Content } from './layer-1-content/layer-1-content';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Layer1, Layer1Content],
   selector: 'app-root',
-  styleUrl: './app.css',
-  templateUrl: './app.html',
+  template: `
+    <app-layer-1>
+    </app-layer-1>
+    <!-- <layer-1-content/> -->
+    <router-outlet />
+  `,
+  styles: ``,
 })
 export class App {
-  protected readonly title = signal('lifecycle');
+  ngDoCheck(): void {
+    console.log('App ngDoCheck');
+  }
 }
