@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
-import { Layer2 } from '../layer-2/layer-2';
+import { Layer12 } from '../layer-1-2/layer-1-2';
 
 @Component({
-  imports: [Layer2],
+  imports: [Layer12],
   selector: 'layer-1-content',
   template: `
     <p>Layer1Content</p>
-    <app-layer-2 />
+    <app-layer-1-2 />
   `,
   styles: ``,
 })
