@@ -1,14 +1,18 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { Layer1 } from './layer-1/layer-1';
-import { Layer12 } from './layer-1-2/layer-1-2';
+import { Library } from './library/library';
+import { LibraryManual } from './library-manual/library-manual';
+import { BookFactoryHook } from './book-factory-hook/book-factory-hook';
+import { DirectDomManipulation } from './direct-dom-manipulation/direct-dom-manipulation';
 
 @Component({
-  imports: [RouterOutlet, Layer1, Layer12],
+  // imports: [RouterOutlet, Library, Layer12],
+  imports: [Library, LibraryManual, BookFactoryHook, DirectDomManipulation],
   selector: 'app-root',
   template: `
-    <app-layer-1 />
-    <app-layer-1-2 />
+    <library />
+    <!-- <library-manual /> -->
+    <book-factory-hook />
+    <!-- <direct-dom-manipulation /> -->
   `,
   styles: ``,
   providers: []

@@ -1,7 +1,7 @@
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter } from '@angular/router';
 import { routes } from './app.routes';
-import { ENDPOINT_URL } from './endpoint-url.token';
+import { ENDPOINT_URL } from './tokens';
 
 export const appConfig: ApplicationConfig = {
   providers: [
